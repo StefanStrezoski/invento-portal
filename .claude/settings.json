@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s \"http://localhost:3000/src/main.js\")",
+      "Bash(curl -s \"http://localhost:3000/@id/__x00__unfonts.css\" -o /tmp/unfonts2.css)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" \"http://localhost:3000/node_modules/@fontsource/space-grotesk/files/space-grotesk-latin-400-normal.woff2\")",
+      "Bash(curl -s \"http://localhost:3000/src/styles/main.scss\" -o /tmp/mainscss.css)",
+      "PowerShell(Get-NetTCPConnection -LocalPort 3000 -State Listen -ErrorAction SilentlyContinue)",
+      "PowerShell(Get-Process -Id 8040)",
+      "PowerShell(Stop-Process -Id 8040 -Force)"
+    ]
+  }
+}

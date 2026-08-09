@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm -v)",
+      "Bash(npm create *)",
+      "Bash(npx create-vuetify *)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Read(//tmp/**)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://localhost:3000 --max-time 3)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://localhost:3000/ --max-time 5)",
+      "Bash(chromium-cli --session invento)",
+      "Bash(command -v npx)",
+      "Read(//c/Users/Stefan/AppData/Local/**)",
+      "Read(//c//**)",
+      "Bash(curl -s http://localhost:3000/)",
+      "Bash(curl -s http://localhost:3000/src/styles/settings.scss?direct)",
+      "Bash(curl -s http://localhost:3000/layers.css)",
+      "Bash(curl -s http://localhost:3000/layers.css -o /tmp/layers.css)",
+      "Bash(curl -s http://localhost:3000/unfonts.css -o /tmp/unfonts.css)"
+    ]
+  }
+}
